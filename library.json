@@ -32,6 +32,28 @@
         "advanced"
       ],
       "added": "2026-08-24"
+    },
+    {
+      "id": "french-at-the-ticket-counter",
+      "name": "French at the ticket counter",
+      "description": "Practise choosing train tickets, checking times and correcting a booking in French with English explanations for A1–A2 learners.",
+      "type": "flashcards",
+      "topic": "Languages",
+      "author": "levindong2026",
+      "repo": "https://github.com/levindong2026/parle-french-pronunciation-data",
+      "branch": "main",
+      "files": [
+        "docs/atelier/au-billet/french-rail.md"
+      ],
+      "cards": 12,
+      "license": "CC-BY-4.0",
+      "original": true,
+      "tags": [
+        "french",
+        "travel",
+        "beginner"
+      ],
+      "added": "2026-12-13"
     }
   ]
 }
